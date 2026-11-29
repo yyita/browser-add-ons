@@ -1,0 +1,97 @@
+/********************
+ 添加日期： 2026-11-21 (UTC+08:00)
+ 屏蔽内容： 首页/个人空间：搜索输入框底部的热搜榜
+ 屏蔽理由： 语义与行为不符
+ ********************/
+.trending
+{
+    display: none !important;
+}
+/********************
+ 添加日期： 2026-11-21 (UTC+08:00)
+ 屏蔽内容： 首页/个人空间：“登录”按钮底部的弹出式面板
+ 屏蔽理由： 会冗余地自动弹出
+ ********************/
+.v-popover
+{
+    display: none !important;
+}
+/********************
+ 添加日期： 2026-11-20 (UTC+08:00)
+ 屏蔽内容： 首页：正左方的滑动广告牌
+ 屏蔽理由： 商业推广
+ ********************/
+.recommended-swipe
+{
+    display: none !important;
+}
+/********************
+ 添加日期： 2026-11-20 (UTC+08:00)
+ 屏蔽内容： 首页/个人空间：右下角的登录提示
+ 屏蔽理由： 商业留存
+ ********************/
+.login-tip
+{
+    display: none !important;
+}
+/********************
+ 添加日期： 2026-11-20 (UTC+08:00)
+ 屏蔽内容： 首页：部分视频卡片底部的标签
+ 屏蔽理由： 热度标记与商业推流两用
+ ********************/
+.bili-video-card__info--rcmd-text
+{
+    display: none !important;
+}
+.bili-video-card__info--icon-text
+{
+    display: none !important;
+}
+/********************
+ 添加日期： 2026-11-20 (UTC+08:00)
+ 屏蔽内容： 首页：分区卡片（直播、番剧、国创、综艺、课堂、电影、电视剧、纪录片和漫画）
+ 屏蔽理由： 约等于广告
+ ********************/
+:is(.feed-card,
+    .bili-feed-card,
+    .bili-video-card
+):has(.floor-single-card)
+{
+    display: none !important;
+}
+.floor-single-card
+{
+    display: none !important;
+}
+:is(.feed-card,
+    .bili-feed-card,
+    .bili-video-card
+):has(.bili-live-card)
+{
+    display: none !important;
+}
+/********************
+ 添加日期： 2026-11-20 (UTC+08:00)
+ 屏蔽内容： 首页/搜索页：含火箭图标的视频卡片
+ 屏蔽理由： 商业推流
+ ********************/
+:is(.col_3.col_xs_1_5.col_md_2.col_xl_1_7.mb_x40,  /* 11-28 */
+    .feed-card,
+    .bili-feed-card,
+    .bili-video-card
+):has(path[d^="M16.9122 1.50323"])
+{
+    display: none !important;
+}
+/********************
+ 添加日期： 2026-11-20 (UTC+08:00)
+ 屏蔽内容： 首页：广告卡片
+ 屏蔽理由： 商业推广
+ ********************/
+:is(.feed-card,
+    .bili-feed-card,
+    .bili-video-card
+):has(a[href*="cm.bilibili.com"])  /* 广告链接特征 */
+{
+    display: none !important;
+}

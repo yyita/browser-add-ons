@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "加载项",
+  "version": "2026.11.29",
+  "content_scripts":
+  [
+    {
+      "run_at": "document_start",
+      "matches": ["https://original.chatglm.cn/*"],
+      "css": ["css/original.chatglm.cn.css"]
+    },
+    {
+      "run_at": "document_start",
+      "matches": ["https://chatglm.cn/*"],
+      "css": ["css/chatglm.cn.css"],
+      "js": ["js/chatglm.cn.js"]
+    },
+    {
+      "run_at": "document_start",
+      "matches": ["https://bilibili.com/*",
+                  "https://www.bilibili.com/*",
+                  "https://search.bilibili.com/*",
+                  "https://space.bilibili.com/*"],
+      "css": ["css/bilibili.css"],
+      "js": ["js/bilibili.js"]
+    },
+    {
+      "run_at": "document_start",
+      "matches": ["https://bilibili.com/video/*",
+                  "https://www.bilibili.com/video/*"],
+      "css": ["css/bilibili-video.css"]
+    }
+  ]
+}
