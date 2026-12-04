@@ -90,11 +90,17 @@ function tryCloseDanmaku()
         let elements = document.getElementsByClassName("bui-danmaku-switch-input");
         if (elements.length > 0)
         {
-            if (elements[0].checked)
+            const danmaku = elements[0];
+            if (danmaku.ariaChecked === 'true')
             {
-                console.info("准备尝试隐藏登录遮罩");
-                elements[0].click();
-            };
+                danmaku.click();
+                console.info(`弹幕状态： true -> ${danmaku.ariaChecked}`);
+            }
+            if (danmaku.ariaChecked === 'mixed')
+            {
+                danmaku.click();
+                console.info(`弹幕状态： mixed -> ${danmaku.ariaChecked}`);
+            }
             observer.disconnect();
         }
     }).observe(document.body, { childList: true, subtree: true });
